@@ -14,3 +14,9 @@ LeanCloud 提供了 `Save(AVObject)` 和 `SaveAll(List<AVObject>)` 接口，实�
 ### 两种方式优略点：
 1. 优点是递归逻辑单一；缺点是请求批次较多
 2. 优点是请求批次较少；缺点是需要额外的递归逻辑和字段表示关系
+
+### 步骤：
+1. 递归引用关系，根据 `ObjectId == null` 为条件生成 Batch Stack，而调用节点则默认保存
+2. Batch Stack 出栈
+3. 从 Batch 中得到 Dirty AVObject 生成 Batch Request 并发送请求
+（Dirty 条件是 ObjectId == null 或 Operation.Count > 0）
