@@ -7,7 +7,12 @@
 5. 将 Unity Project 中 Plugins/，package.json 拷贝至空目录
 6. 将目录 push 仓库的指定 tag，如 upm-storage-x.y.z（x.y.z 为版本号）
 
-## 注意
+## 说明
 
 - 由于 travis 使用 Unity 需要序列号激活（不能使用免费版本），暂时先在本地 push
 - OpenUPM 暂缓推送
+
+## 注意
+
+- deploy-upm.sh 中 Unity 的安装目录 UNITY_PATH 在 Hub 安装时，会因为版本不一致导致安装目录不同
+- 通过 ssh push 的方式，注意 GitHub 上有操作的密钥
