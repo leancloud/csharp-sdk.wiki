@@ -12,6 +12,13 @@
 - 由于 travis 使用 Unity 需要序列号激活（不能使用免费版本），暂时先在本地 push
 - OpenUPM 暂缓推送
 
+## 发布命令
+
+```shell
+# x.y.z 为 Releases 中对应版本号（tag）
+./script/deploy-upm.sh x.y.z
+```
+
 ## 注意
 
 - deploy-upm.sh 中 Unity 的安装目录 UNITY_PATH 在 Hub 安装时，会因为版本不一致导致安装目录不同
