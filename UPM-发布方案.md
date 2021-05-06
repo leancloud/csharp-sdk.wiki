@@ -23,3 +23,4 @@
 
 - deploy-upm.sh 中 Unity 的安装目录 UNITY_PATH 在 Hub 安装时，会因为版本不一致导致安装目录不同
 - 通过 ssh push 的方式，注意 GitHub 上有操作的密钥
+- 使用 Unity 免费版本，在执行前，需要先激活（个人版每次激活只有 24h）
