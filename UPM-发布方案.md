@@ -16,7 +16,7 @@
 
 ```shell
 # x.y.z 为 Releases 中对应版本号（tag）
-./script/deploy-upm.sh x.y.z
+source .env && sh ./script/deploy.sh x.y.z
 ```
 
 ## 注意
